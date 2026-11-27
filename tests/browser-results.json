@@ -1,0 +1,364 @@
+{
+  "browser": "151.0.7922.34",
+  "results": [
+    {
+      "name": "离线浏览器首页",
+      "input": "Playwright 离线上下文，资源内嵌读取",
+      "expected": "用循证方法读懂健康衰老",
+      "actual": "用循证方法读懂健康衰老",
+      "pass": true
+    },
+    {
+      "name": "新评估无预填值",
+      "input": "点击开始健康评估",
+      "expected": [
+        "",
+        ""
+      ],
+      "actual": [
+        "",
+        ""
+      ],
+      "pass": true
+    },
+    {
+      "name": "75 分钟高强度等效 150 分钟",
+      "input": "只填高强度 75",
+      "expected": "100 分",
+      "actual": "100 分",
+      "pass": true
+    },
+    {
+      "name": "混合强度分开计入",
+      "input": "中等 50、高强度 50",
+      "expected": "100 分",
+      "actual": "100 分",
+      "pass": true
+    },
+    {
+      "name": "部分填写进度",
+      "input": "运动=150 / 睡眠=7.5",
+      "expected": "2 / 8",
+      "actual": "2 / 8",
+      "pass": true
+    },
+    {
+      "name": "部分报告",
+      "input": "仅填写运动和睡眠",
+      "expected": [
+        "— / 100",
+        "2 / 8",
+        0,
+        2
+      ],
+      "actual": [
+        "— / 100",
+        "2 / 8",
+        0,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "name": "空表型年龄阻止计算",
+      "input": "提交空表单",
+      "expected": 10,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "name": "体检换算和零 CRP",
+      "input": "ALB 4.5 g/dL / CRP=0",
+      "expected": "44.8 岁",
+      "actual": "44.8 岁",
+      "pass": true
+    },
+    {
+      "name": "切换单位清空旧值与年龄",
+      "input": "5.05 mmol/L 后切到 mg/dL",
+      "expected": [
+        "",
+        false
+      ],
+      "actual": [
+        "",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "name": "旧读数不会被当作新单位计算",
+      "input": "切换单位后未重填",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "重填等价单位后年龄一致",
+      "input": "重新填约 90.99 mg/dL",
+      "expected": "44.8 岁",
+      "actual": "44.8 岁",
+      "pass": true
+    },
+    {
+      "name": "负 CRP 阻止计算",
+      "input": -1,
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "示例区有三个入口",
+      "input": "点击体验示例",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "name": "载入案例 A",
+      "input": "A",
+      "expected": [
+        "100.0 / 100",
+        "44.8 岁",
+        true,
+        8
+      ],
+      "actual": [
+        "100.0 / 100",
+        "44.8 岁",
+        true,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "name": "载入案例 B",
+      "input": "B",
+      "expected": [
+        "41.9 / 100",
+        "54.4 岁",
+        true,
+        8
+      ],
+      "actual": [
+        "41.9 / 100",
+        "54.4 岁",
+        true,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "name": "模拟实时变化",
+      "input": "活动 25→150 / 睡眠 5.5→7.5",
+      "expected": [
+        "59.4 / 100",
+        "基线 41.9，变化 +17.5 分。",
+        "54.4 岁"
+      ],
+      "actual": [
+        "59.4 / 100",
+        "基线 41.9，变化 +17.5 分。",
+        "54.4 岁"
+      ],
+      "pass": true
+    },
+    {
+      "name": "恢复模拟基线",
+      "input": "点击重置",
+      "expected": "41.9 / 100",
+      "actual": "41.9 / 100",
+      "pass": true
+    },
+    {
+      "name": "载入案例 C",
+      "input": "C",
+      "expected": [
+        "63.8 / 100",
+        "67.7 岁",
+        true,
+        8
+      ],
+      "actual": [
+        "63.8 / 100",
+        "67.7 岁",
+        true,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "name": "间接非 HDL 与治疗扣分",
+      "input": "180-50 mg/dL / 服药",
+      "expected": "40 分",
+      "actual": "40 分",
+      "pass": true
+    },
+    {
+      "name": "恢复个人数据",
+      "input": "离开合成案例",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "个人草稿独立",
+      "input": "返回健康行为",
+      "expected": [
+        "150",
+        "7.5"
+      ],
+      "actual": [
+        "150",
+        "7.5"
+      ],
+      "pass": true
+    },
+    {
+      "name": "科学页面内容",
+      "input": "点击科学依据",
+      "expected": [
+        12,
+        10
+      ],
+      "actual": [
+        12,
+        10
+      ],
+      "pass": true
+    },
+    {
+      "name": "未使用 Web Storage",
+      "input": "运行并浏览页面",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 home",
+      "input": 390,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 health",
+      "input": 390,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 pheno",
+      "input": 390,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 report",
+      "input": 390,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 science",
+      "input": 390,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 home",
+      "input": 320,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 health",
+      "input": 320,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 pheno",
+      "input": 320,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 report",
+      "input": 320,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 science",
+      "input": 320,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 home",
+      "input": 768,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 health",
+      "input": 768,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 pheno",
+      "input": 768,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 report",
+      "input": 768,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "无页面横向溢出 science",
+      "input": 768,
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "刷新清空个人数据",
+      "input": "页面刷新后重开评估",
+      "expected": "0 / 8",
+      "actual": "0 / 8",
+      "pass": true
+    },
+    {
+      "name": "执行期未发起 HTTP 请求",
+      "input": "整套离线流程",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "页面无运行时异常",
+      "input": "整套离线流程",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    }
+  ]
+}

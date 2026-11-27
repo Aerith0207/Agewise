@@ -1,0 +1,3203 @@
+[
+  {
+    "name": "PhenoAge 独立概率公式 1",
+    "input": {
+      "age": 55,
+      "alb": 45,
+      "crea": 74,
+      "glu": 5.05,
+      "crp": 0.8,
+      "lym": 32,
+      "mcv": 88,
+      "rdw": 12.4,
+      "alp": 66,
+      "wbc": 5.5
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 独立概率公式 2",
+    "input": {
+      "age": 55,
+      "alb": 42,
+      "crea": 86,
+      "glu": 5.8,
+      "crp": 2.5,
+      "lym": 27,
+      "mcv": 90,
+      "rdw": 13.2,
+      "alp": 79,
+      "wbc": 7.1
+    },
+    "expected": 54.444148597376014,
+    "actual": 54.444148597376014,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 独立概率公式 3",
+    "input": {
+      "age": 55,
+      "alb": 39,
+      "crea": 105,
+      "glu": 7.4,
+      "crp": 6.4,
+      "lym": 22,
+      "mcv": 94,
+      "rdw": 14.1,
+      "alp": 102,
+      "wbc": 8.3
+    },
+    "expected": 67.68556243644517,
+    "actual": 67.68556243644515,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 独立概率公式 4",
+    "input": {
+      "age": 55,
+      "alb": 42,
+      "crea": 86,
+      "glu": 5.8,
+      "crp": 0,
+      "lym": 27,
+      "mcv": 90,
+      "rdw": 13.2,
+      "alp": 79,
+      "wbc": 7.1
+    },
+    "expected": 54.20812941690483,
+    "actual": 54.20812941690484,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 独立概率公式 5",
+    "input": {
+      "age": 20,
+      "alb": 42,
+      "crea": 86,
+      "glu": 5.8,
+      "crp": 2.5,
+      "lym": 27,
+      "mcv": 90,
+      "rdw": 13.2,
+      "alp": 79,
+      "wbc": 7.1
+    },
+    "expected": 23.252726205095197,
+    "actual": 23.2527262050952,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 独立概率公式 6",
+    "input": {
+      "age": 84,
+      "alb": 42,
+      "crea": 86,
+      "glu": 5.8,
+      "crp": 2.5,
+      "lym": 27,
+      "mcv": 90,
+      "rdw": 13.2,
+      "alp": 79,
+      "wbc": 7.1
+    },
+    "expected": 80.28847000812299,
+    "actual": 80.28847000812297,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 alb",
+    "input": {
+      "alb": 4.5,
+      "unit": "g/dL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 crea",
+    "input": {
+      "crea": 0.8370879745525255,
+      "unit": "mg/dL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 glu",
+    "input": {
+      "glu": 90.99099099099098,
+      "unit": "mg/dL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 crp",
+    "input": {
+      "crp": 0.08,
+      "unit": "mg/dL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 alp",
+    "input": {
+      "alp": 1.1,
+      "unit": "μkat/L"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "单位等价 wbc",
+    "input": {
+      "wbc": 5.5,
+      "unit": "×10³/μL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "白细胞第三单位",
+    "input": {
+      "wbc": 5500,
+      "unit": "个/μL"
+    },
+    "expected": 44.83641466423889,
+    "actual": 44.83641466423889,
+    "tolerance": 1e-9,
+    "pass": true
+  },
+  {
+    "name": "空白 PhenoAge",
+    "input": "无输入",
+    "expected": 10,
+    "actual": 10,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 alb",
+    "input": {
+      "key": "alb",
+      "value": ""
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 crea",
+    "input": {
+      "key": "crea",
+      "value": "-1"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 glu",
+    "input": {
+      "key": "glu",
+      "value": "not a number"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 rdw",
+    "input": {
+      "key": "rdw",
+      "value": "Infinity"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 crp",
+    "input": {
+      "key": "crp",
+      "value": "<0.1"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 crp",
+    "input": {
+      "key": "crp",
+      "value": "-0.01"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 crp",
+    "input": {
+      "key": "crp",
+      "value": "-1e-12"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 lym",
+    "input": {
+      "key": "lym",
+      "value": "101"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 wbc",
+    "input": {
+      "key": "wbc",
+      "value": "1e+99"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 age",
+    "input": {
+      "key": "age",
+      "value": "19"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 age",
+    "input": {
+      "key": "age",
+      "value": "121"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "PhenoAge 拒绝 alpUnit",
+    "input": {
+      "key": "alpUnit",
+      "value": "bad"
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "高累计风险时仍返回有限值",
+    "input": {
+      "age": 120,
+      "alb": 100,
+      "crea": 3000,
+      "glu": 100,
+      "crp": 1000,
+      "lym": 100,
+      "mcv": 200,
+      "rdw": 50,
+      "alp": 5000,
+      "wbc": 500
+    },
+    "expected": true,
+    "actual": true,
+    "pass": true
+  },
+  {
+    "name": "低端且 CRP 为 0 的有限值",
+    "input": {},
+    "expected": true,
+    "actual": true,
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 0",
+    "input": {
+      "olive": 0,
+      "greens": 0,
+      "veg": 0,
+      "berries": 0,
+      "fruit": 0,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 1",
+    "input": {
+      "olive": 2,
+      "greens": 0,
+      "veg": 0,
+      "berries": 0,
+      "fruit": 0,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 2",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 0,
+      "berries": 0,
+      "fruit": 0,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      2,
+      0
+    ],
+    "actual": [
+      2,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 3",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 0,
+      "fruit": 0,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      3,
+      0
+    ],
+    "actual": [
+      3,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 4",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 0,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      4,
+      25
+    ],
+    "actual": [
+      4,
+      25
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 5",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 4,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      5,
+      25
+    ],
+    "actual": [
+      5,
+      25
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 6",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 0,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      6,
+      25
+    ],
+    "actual": [
+      6,
+      25
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 7",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 6,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      7,
+      25
+    ],
+    "actual": [
+      7,
+      25
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 8",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 5,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      8,
+      50
+    ],
+    "actual": [
+      8,
+      50
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 9",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 6,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      9,
+      50
+    ],
+    "actual": [
+      9,
+      50
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 10",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 0,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      10,
+      50
+    ],
+    "actual": [
+      10,
+      50
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 11",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 0,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      11,
+      50
+    ],
+    "actual": [
+      11,
+      50
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 12",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 3,
+      "sweets": 5,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      12,
+      80
+    ],
+    "actual": [
+      12,
+      80
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 13",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 3,
+      "sweets": 4,
+      "nuts": 0,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      13,
+      80
+    ],
+    "actual": [
+      13,
+      80
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 14",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 3,
+      "sweets": 4,
+      "nuts": 4,
+      "fast": 2,
+      "alcohol": 0
+    },
+    "expected": [
+      14,
+      80
+    ],
+    "actual": [
+      14,
+      80
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 15",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 3,
+      "sweets": 4,
+      "nuts": 4,
+      "fast": 1,
+      "alcohol": 0
+    },
+    "expected": [
+      15,
+      100
+    ],
+    "actual": [
+      15,
+      100
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 映射 16",
+    "input": {
+      "olive": 2,
+      "greens": 7,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1,
+      "meat": 3,
+      "fish": 1,
+      "chicken": 5,
+      "cheese": 4,
+      "butter": 5,
+      "beans": 3,
+      "grains": 3,
+      "sweets": 4,
+      "nuts": 4,
+      "fast": 1,
+      "alcohol": 1
+    },
+    "expected": [
+      16,
+      100
+    ],
+    "actual": [
+      16,
+      100
+    ],
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 olive",
+    "input": 1.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 greens",
+    "input": 6.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 veg",
+    "input": 1.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 berries",
+    "input": 1.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 fruit",
+    "input": 0.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 meat",
+    "input": 3.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 fish",
+    "input": 0.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 chicken",
+    "input": 5.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 cheese",
+    "input": 4.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 butter",
+    "input": 5.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 beans",
+    "input": 2.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 grains",
+    "input": 2.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 sweets",
+    "input": 4.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 nuts",
+    "input": 3.99,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 阈值外侧 fast",
+    "input": 1.01,
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 0,
+      "alcoholSex": ""
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 7,
+      "alcoholSex": "female"
+    },
+    "expected": 1,
+    "actual": 1,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 7.1,
+      "alcoholSex": "female"
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 14,
+      "alcoholSex": "male"
+    },
+    "expected": 1,
+    "actual": 1,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 14.1,
+      "alcoholSex": "male"
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "MEPA 饮酒",
+    "input": {
+      "alcohol": 1,
+      "alcoholSex": ""
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "activity activity 0",
+    "input": {
+      "activity": 0
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "activity activity 1",
+    "input": {
+      "activity": 1
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "activity activity 29",
+    "input": {
+      "activity": 29
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "activity activity 30",
+    "input": {
+      "activity": 30
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "activity activity 59",
+    "input": {
+      "activity": 59
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "activity activity 60",
+    "input": {
+      "activity": 60
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "activity activity 89",
+    "input": {
+      "activity": 89
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "activity activity 90",
+    "input": {
+      "activity": 90
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "activity activity 119",
+    "input": {
+      "activity": 119
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "activity activity 120",
+    "input": {
+      "activity": 120
+    },
+    "expected": 90,
+    "actual": 90,
+    "pass": true
+  },
+  {
+    "name": "activity activity 149",
+    "input": {
+      "activity": 149
+    },
+    "expected": 90,
+    "actual": 90,
+    "pass": true
+  },
+  {
+    "name": "activity activity 150",
+    "input": {
+      "activity": 150
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "activity activity 200",
+    "input": {
+      "activity": 200
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "activity activity 0.5",
+    "input": {
+      "activity": 0.5
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "activity activity -1",
+    "input": {
+      "activity": -1
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "activity activity 10081",
+    "input": {
+      "activity": 10081
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 0 / 74",
+    "input": {
+      "activity": 0,
+      "vigorousActivity": 74
+    },
+    "expected": [
+      90,
+      148
+    ],
+    "actual": [
+      90,
+      148
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 0 / 75",
+    "input": {
+      "activity": 0,
+      "vigorousActivity": 75
+    },
+    "expected": [
+      100,
+      150
+    ],
+    "actual": [
+      100,
+      150
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 50 / 50",
+    "input": {
+      "activity": 50,
+      "vigorousActivity": 50
+    },
+    "expected": [
+      100,
+      150
+    ],
+    "actual": [
+      100,
+      150
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 null / 75",
+    "input": {
+      "activity": null,
+      "vigorousActivity": 75
+    },
+    "expected": [
+      100,
+      150
+    ],
+    "actual": [
+      100,
+      150
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 null / 0",
+    "input": {
+      "activity": null,
+      "vigorousActivity": 0
+    },
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 null / null",
+    "input": {
+      "activity": null,
+      "vigorousActivity": null
+    },
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 20 / 0.5",
+    "input": {
+      "activity": 20,
+      "vigorousActivity": 0.5
+    },
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "成人运动当量 10080 / 1",
+    "input": {
+      "activity": 10080,
+      "vigorousActivity": 1
+    },
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 3.99",
+    "input": {
+      "sleep": 3.99
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 4",
+    "input": {
+      "sleep": 4
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 4.99",
+    "input": {
+      "sleep": 4.99
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 5",
+    "input": {
+      "sleep": 5
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 5.99",
+    "input": {
+      "sleep": 5.99
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 6",
+    "input": {
+      "sleep": 6
+    },
+    "expected": 70,
+    "actual": 70,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 6.99",
+    "input": {
+      "sleep": 6.99
+    },
+    "expected": 70,
+    "actual": 70,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 7",
+    "input": {
+      "sleep": 7
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 8.99",
+    "input": {
+      "sleep": 8.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 9",
+    "input": {
+      "sleep": 9
+    },
+    "expected": 90,
+    "actual": 90,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 9.99",
+    "input": {
+      "sleep": 9.99
+    },
+    "expected": 90,
+    "actual": 90,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 10",
+    "input": {
+      "sleep": 10
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 24",
+    "input": {
+      "sleep": 24
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 24.01",
+    "input": {
+      "sleep": 24.01
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 3",
+    "input": {
+      "sleepAdjust": "yes",
+      "sleep": 3
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 4",
+    "input": {
+      "sleepAdjust": "yes",
+      "sleep": 4
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "sleep sleep 7",
+    "input": {
+      "sleepAdjust": "yes",
+      "sleep": 7
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking never",
+    "input": {
+      "nds": "no",
+      "secondhand": "no",
+      "smoking": "never"
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former5",
+    "input": {
+      "nds": "no",
+      "secondhand": "no",
+      "smoking": "former5"
+    },
+    "expected": 75,
+    "actual": 75,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former1",
+    "input": {
+      "nds": "no",
+      "secondhand": "no",
+      "smoking": "former1"
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former0",
+    "input": {
+      "nds": "no",
+      "secondhand": "no",
+      "smoking": "former0"
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking current",
+    "input": {
+      "nds": "no",
+      "secondhand": "no",
+      "smoking": "current"
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking never",
+    "input": {
+      "nds": "no",
+      "secondhand": "yes",
+      "smoking": "never"
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former5",
+    "input": {
+      "nds": "no",
+      "secondhand": "yes",
+      "smoking": "former5"
+    },
+    "expected": 55,
+    "actual": 55,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former1",
+    "input": {
+      "nds": "no",
+      "secondhand": "yes",
+      "smoking": "former1"
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former0",
+    "input": {
+      "nds": "no",
+      "secondhand": "yes",
+      "smoking": "former0"
+    },
+    "expected": 5,
+    "actual": 5,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking current",
+    "input": {
+      "nds": "no",
+      "secondhand": "yes",
+      "smoking": "current"
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking never",
+    "input": {
+      "nds": "yes",
+      "secondhand": "no",
+      "smoking": "never"
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking former5",
+    "input": {
+      "nds": "yes",
+      "secondhand": "no",
+      "smoking": "former5"
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "nicotine smoking current",
+    "input": {
+      "nds": "yes",
+      "secondhand": "no",
+      "smoking": "current"
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "nicotine secondhand ",
+    "input": {
+      "smoking": "never",
+      "nds": "yes",
+      "secondhand": ""
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "nicotine secondhand yes",
+    "input": {
+      "smoking": "never",
+      "nds": "yes",
+      "secondhand": "yes"
+    },
+    "expected": 5,
+    "actual": 5,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 18.49",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 18.49
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 18.5",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 18.5
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 24.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 24.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 25",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 25
+    },
+    "expected": 70,
+    "actual": 70,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 29.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 29.99
+    },
+    "expected": 70,
+    "actual": 70,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 30",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 30
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 34.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 34.99
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 35",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 35
+    },
+    "expected": 15,
+    "actual": 15,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 39.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 39.99
+    },
+    "expected": 15,
+    "actual": 15,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 40",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "weight": 40
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 18.49",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 18.49
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 18.5",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 18.5
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 22.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 22.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 23",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 23
+    },
+    "expected": 75,
+    "actual": 75,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 24.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 24.99
+    },
+    "expected": 75,
+    "actual": 75,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 25",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 25
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 29.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 29.99
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 30",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 30
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 34.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 34.99
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 35",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "weight": 35
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 18",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "bmiClinical": "50",
+      "weight": 18
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 25",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "bmiClinical": "50",
+      "weight": 25
+    },
+    "expected": 70,
+    "actual": 70,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 26",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "bmiClinical": "100",
+      "weight": 26
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 30",
+    "input": {
+      "height": 100,
+      "bmiRule": "general",
+      "bmiClinical": "100",
+      "weight": 30
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 25",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "bmiClinical": "100",
+      "weight": 25
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 29.99",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "bmiClinical": "100",
+      "weight": 29.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bmi weight 30",
+    "input": {
+      "height": 100,
+      "bmiRule": "asian",
+      "bmiClinical": "100",
+      "weight": 30
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 129.99",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 129.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 130",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 130
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 159.99",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 159.99
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 160",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 160
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 189.99",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 189.99
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 190",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 190
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 219.99",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 219.99
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 220",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "nonHDL": 220
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 120",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "nonHDL": 120
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 130",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "nonHDL": 130
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 160",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "nonHDL": 160
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 190",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "nonHDL": 190
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 220",
+    "input": {
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "nonHDL": 220
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 3.361779156969227",
+    "input": {
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "nonHDL": 3.361779156969227
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "lipids nonHDL 4.137574347039048",
+    "input": {
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "nonHDL": 4.137574347039048
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "lipids hdl 50",
+    "input": {
+      "totalChol": 180,
+      "lipidMode": "subtract",
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "hdl": 50
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "lipids hdl 179",
+    "input": {
+      "totalChol": 180,
+      "lipidMode": "subtract",
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "hdl": 179
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "lipids hdl 180",
+    "input": {
+      "totalChol": 180,
+      "lipidMode": "subtract",
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "hdl": 180
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "lipids hdl 181",
+    "input": {
+      "totalChol": 180,
+      "lipidMode": "subtract",
+      "lipidUnit": "mg",
+      "lipidRx": "no",
+      "hdl": 181
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 99.99",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "leGlucose": 99.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 100",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "leGlucose": 100
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 125.99",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "leGlucose": 125.99
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 126",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "leGlucose": 126
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.55",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "leGlucose": 5.55
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 6.993",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "leGlucose": 6.993
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.69",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "leGlucose": 5.69
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.7",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "leGlucose": 5.7
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 6.49",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "leGlucose": 6.49
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 6.5",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "leGlucose": 6.5
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.69",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "glucoseAdjust": "yes",
+      "leGlucose": 5.69
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.7",
+    "input": {
+      "diabetes": "none",
+      "glucoseType": "a1c",
+      "glucoseAdjust": "yes",
+      "leGlucose": 5.7
+    },
+    "expected": 60,
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 6.99",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 6.99
+    },
+    "expected": 40,
+    "actual": 40,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 7",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 7
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 7.99",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 7.99
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 8",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 8
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 8.99",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 8.99
+    },
+    "expected": 20,
+    "actual": 20,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 9",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 9
+    },
+    "expected": 10,
+    "actual": 10,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 9.99",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 9.99
+    },
+    "expected": 10,
+    "actual": 10,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 10",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "leGlucose": 10
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "glucose leGlucose 5.1",
+    "input": {
+      "diabetes": "diagnosed",
+      "glucoseType": "fbgMmol",
+      "leGlucose": 5.1
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 119.99",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 119.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 120",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 120
+    },
+    "expected": 75,
+    "actual": 75,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 129.99",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 129.99
+    },
+    "expected": 75,
+    "actual": 75,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 130",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 130
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 139.99",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 139.99
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 140",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 140
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 159.99",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 159.99
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 160",
+    "input": {
+      "dbp": 70,
+      "bpRx": "no",
+      "sbp": 160
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 79.99",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 79.99
+    },
+    "expected": 100,
+    "actual": 100,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 80",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 80
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 89.99",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 89.99
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 90",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 90
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 99.99",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 99.99
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 100",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 100
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "bp dbp 120",
+    "input": {
+      "sbp": 118,
+      "bpRx": "no",
+      "dbp": 120
+    },
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 119",
+    "input": {
+      "dbp": 70,
+      "bpRx": "yes",
+      "sbp": 119
+    },
+    "expected": 80,
+    "actual": 80,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 120",
+    "input": {
+      "dbp": 70,
+      "bpRx": "yes",
+      "sbp": 120
+    },
+    "expected": 55,
+    "actual": 55,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 130",
+    "input": {
+      "dbp": 70,
+      "bpRx": "yes",
+      "sbp": 130
+    },
+    "expected": 30,
+    "actual": 30,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 140",
+    "input": {
+      "dbp": 70,
+      "bpRx": "yes",
+      "sbp": 140
+    },
+    "expected": 5,
+    "actual": 5,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 160",
+    "input": {
+      "dbp": 70,
+      "bpRx": "yes",
+      "sbp": 160
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 119",
+    "input": {
+      "dbp": 89,
+      "bpRx": "no",
+      "sbp": 119
+    },
+    "expected": 50,
+    "actual": 50,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 140",
+    "input": {
+      "dbp": 89,
+      "bpRx": "no",
+      "sbp": 140
+    },
+    "expected": 25,
+    "actual": 25,
+    "pass": true
+  },
+  {
+    "name": "bp sbp 160",
+    "input": {
+      "dbp": 89,
+      "bpRx": "no",
+      "sbp": 160
+    },
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "name": "AHA Appendix 3 成人例 1 初访",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "general",
+      "height": 100,
+      "lipidMode": "direct",
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "bpRx": "yes",
+      "olive": 0,
+      "greens": 0,
+      "veg": 0,
+      "berries": 2,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": 2,
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 90,
+      "sleep": 6.5,
+      "weight": 31,
+      "nonHDL": 136,
+      "leGlucose": 107,
+      "sbp": 135,
+      "dbp": 76
+    },
+    "expected": [
+      61.25,
+      80,
+      80,
+      70,
+      100,
+      30,
+      40,
+      60,
+      30
+    ],
+    "actual": [
+      61.25,
+      80,
+      80,
+      70,
+      100,
+      30,
+      40,
+      60,
+      30
+    ],
+    "pass": true
+  },
+  {
+    "name": "AHA Appendix 3 成人例 1 复访",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "general",
+      "height": 100,
+      "lipidMode": "direct",
+      "lipidUnit": "mg",
+      "lipidRx": "yes",
+      "diabetes": "none",
+      "glucoseType": "fbgMg",
+      "bpRx": "yes",
+      "olive": 2,
+      "greens": 8,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": 2,
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 210,
+      "sleep": 8,
+      "weight": 28,
+      "nonHDL": 118,
+      "leGlucose": 92,
+      "sbp": 125,
+      "dbp": 72
+    },
+    "expected": [
+      88.125,
+      100,
+      100,
+      100,
+      100,
+      70,
+      80,
+      100,
+      55
+    ],
+    "actual": [
+      88.125,
+      100,
+      100,
+      100,
+      100,
+      70,
+      80,
+      100,
+      55
+    ],
+    "pass": true
+  },
+  {
+    "name": "完整案例 A",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "asian",
+      "height": 170,
+      "lipidMode": "direct",
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "bpRx": "no",
+      "olive": 2,
+      "greens": 8,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": 2,
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 180,
+      "sleep": 7.6,
+      "weight": 64,
+      "nonHDL": 3,
+      "leGlucose": 5.05,
+      "sbp": 116,
+      "dbp": 74
+    },
+    "expected": [
+      100,
+      [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      8
+    ],
+    "actual": [
+      100,
+      [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      8
+    ],
+    "pass": true
+  },
+  {
+    "name": "完整案例 B",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "former1",
+      "nds": "no",
+      "secondhand": "yes",
+      "bmiRule": "asian",
+      "height": 170,
+      "lipidMode": "direct",
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "bpRx": "no",
+      "olive": 1,
+      "greens": 4,
+      "veg": 1.2,
+      "berries": 0.5,
+      "fruit": 1,
+      "meat": 5,
+      "fish": 0.5,
+      "chicken": 3,
+      "cheese": 3,
+      "butter": 4,
+      "beans": 3,
+      "grains": 1,
+      "sweets": 7,
+      "nuts": 2,
+      "fast": 3,
+      "alcohol": 0,
+      "activity": 25,
+      "sleep": 5.5,
+      "weight": 78,
+      "nonHDL": 3.8,
+      "leGlucose": 5.8,
+      "sbp": 128,
+      "dbp": 84
+    },
+    "expected": [
+      41.875,
+      [
+        25,
+        20,
+        40,
+        30,
+        50,
+        60,
+        60,
+        50
+      ],
+      8
+    ],
+    "actual": [
+      41.875,
+      [
+        25,
+        20,
+        40,
+        30,
+        50,
+        60,
+        60,
+        50
+      ],
+      8
+    ],
+    "pass": true
+  },
+  {
+    "name": "完整案例 C",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "asian",
+      "height": 170,
+      "lipidMode": "direct",
+      "lipidUnit": "mmol",
+      "lipidRx": "yes",
+      "diabetes": "diagnosed",
+      "glucoseType": "a1c",
+      "bpRx": "yes",
+      "olive": 1,
+      "greens": 8,
+      "veg": 2,
+      "berries": 1,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": 2,
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 165,
+      "sleep": 7.4,
+      "weight": 70,
+      "nonHDL": 4.3,
+      "leGlucose": 7.4,
+      "sbp": 146,
+      "dbp": 88
+    },
+    "expected": [
+      63.75,
+      [
+        80,
+        100,
+        100,
+        100,
+        75,
+        20,
+        30,
+        5
+      ],
+      8
+    ],
+    "actual": [
+      63.75,
+      [
+        80,
+        100,
+        100,
+        100,
+        75,
+        20,
+        30,
+        5
+      ],
+      8
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 全部缺失",
+    "input": {},
+    "expected": [
+      0,
+      null
+    ],
+    "actual": [
+      0,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 仅睡眠",
+    "input": {
+      "sleep": 7.5
+    },
+    "expected": [
+      1,
+      null
+    ],
+    "actual": [
+      1,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 有数值 0",
+    "input": {
+      "activity": 0
+    },
+    "expected": [
+      1,
+      null
+    ],
+    "actual": [
+      1,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 非法混合",
+    "input": {
+      "activity": "abc",
+      "sleep": 7
+    },
+    "expected": [
+      1,
+      null
+    ],
+    "actual": [
+      1,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 禁止猜测用药",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "asian",
+      "height": 170,
+      "lipidMode": "direct",
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "bpRx": "",
+      "olive": 2,
+      "greens": 8,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": 2,
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 180,
+      "sleep": 7.6,
+      "weight": 64,
+      "nonHDL": 3,
+      "leGlucose": 5.05,
+      "sbp": 116,
+      "dbp": 74
+    },
+    "expected": [
+      7,
+      null
+    ],
+    "actual": [
+      7,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分评估 MEPA 单项空白",
+    "input": {
+      "vigorousActivity": 0,
+      "smoking": "never",
+      "nds": "no",
+      "secondhand": "no",
+      "bmiRule": "asian",
+      "height": 170,
+      "lipidMode": "direct",
+      "lipidUnit": "mmol",
+      "lipidRx": "no",
+      "diabetes": "none",
+      "glucoseType": "fbgMmol",
+      "bpRx": "no",
+      "olive": 2,
+      "greens": 8,
+      "veg": 2,
+      "berries": 2,
+      "fruit": 1.5,
+      "meat": 2,
+      "fish": "",
+      "chicken": 3,
+      "cheese": 1,
+      "butter": 2,
+      "beans": 4,
+      "grains": 3,
+      "sweets": 2,
+      "nuts": 5,
+      "fast": 0,
+      "alcohol": 0,
+      "activity": 180,
+      "sleep": 7.6,
+      "weight": 64,
+      "nonHDL": 3,
+      "leGlucose": 5.05,
+      "sbp": 116,
+      "dbp": 74
+    },
+    "expected": [
+      7,
+      null
+    ],
+    "actual": [
+      7,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "案例 B 双变量模拟",
+    "input": {
+      "activity": 150,
+      "sleep": 7.5
+    },
+    "expected": [
+      41.875,
+      59.375,
+      17.5,
+      25,
+      5.5
+    ],
+    "actual": [
+      41.875,
+      59.375,
+      17.5,
+      25,
+      5.5
+    ],
+    "pass": true
+  },
+  {
+    "name": "模拟保留高强度时长",
+    "input": {
+      "moderateBaseline": 25,
+      "moderateAfter": 50,
+      "vigorous": 50
+    },
+    "expected": [
+      125,
+      150,
+      1.25
+    ],
+    "actual": [
+      125,
+      150,
+      1.25
+    ],
+    "pass": true
+  },
+  {
+    "name": "部分模拟不生成基线差值",
+    "input": {
+      "sleep": 7,
+      "activity": 150
+    },
+    "expected": [
+      null,
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null,
+      null
+    ],
+    "pass": true
+  },
+  {
+    "name": "B 行为优先级",
+    "input": "B",
+    "expected": [
+      "activity",
+      "diet",
+      "nicotine",
+      "sleep"
+    ],
+    "actual": [
+      "activity",
+      "diet",
+      "nicotine",
+      "sleep"
+    ],
+    "pass": true
+  },
+  {
+    "name": "C 健康因素优先级",
+    "input": "C",
+    "expected": [
+      "bp",
+      "lipids",
+      "glucose",
+      "bmi"
+    ],
+    "actual": [
+      "bp",
+      "lipids",
+      "glucose",
+      "bmi"
+    ],
+    "pass": true
+  }
+]
