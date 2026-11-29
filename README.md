@@ -2,7 +2,7 @@
 
 Evidence-Based Healthy Aging Assessment System
 
-AgeWise 是《揭开衰老之谜》课程的静态 Web 教育原型。它并列展示美国心脏协会 Life’s Essential 8 成人个体评分与 BioAge 固定临床 PhenoAge；两种算法独立运行。
+AgeWise 并列展示美国心脏协会 Life’s Essential 8 成人个体评分与 BioAge 固定临床 PhenoAge；两种算法独立运行。
 
 ## 运行
 
